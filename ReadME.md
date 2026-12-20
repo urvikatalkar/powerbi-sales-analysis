@@ -36,5 +36,5 @@ Microsoft Financial Sample (Excel). Contains Sales, Profit, Country, Product, an
 - Updated the bar chart to use the `Total Sales` measure.
 - Added a `Profit Margin %` card visual (14.23%).
 
-![Day 2 dashboard]img width="963" height="543" alt="screenshot-day2" src="https://github.com/user-attachments/assets/17e239ba-83fa-4e5a-b8d1-36578430bee8" />
+![Day 2 dashboard]<img width="963" height="543" alt="screenshot-day2" src="https://github.com/user-attachments/assets/17e239ba-83fa-4e5a-b8d1-36578430bee8" />
 
