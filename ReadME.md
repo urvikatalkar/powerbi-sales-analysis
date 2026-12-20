@@ -18,13 +18,6 @@ Microsoft Financial Sample (Excel). Contains Sales, Profit, Country, Product, an
 ## Dashboard Screenshot
 [Day 1 chart]<img width="963" height="570" alt="screenshot-day1" src="https://github.com/user-attachments/assets/1a1aa814-cf89-4b86-9789-d7674e0e0bbd" />
 
-
-## Next Steps
-- Clean the data in Power Query.
-- Build a simple data model.
-- Write basic DAX measures for Total Sales and Profit.
-- Build a 2-page dashboard.
-
 ## Files
 - `powerbi-sales-analysis.pbix` — Power BI file
 - `screenshot-day1.png` — first chart screenshot
