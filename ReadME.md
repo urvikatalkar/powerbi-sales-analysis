@@ -16,7 +16,8 @@ Microsoft Financial Sample (Excel). Contains Sales, Profit, Country, Product, an
 4. Saved the `.pbix` file and uploaded it to GitHub.
 
 ## Dashboard Screenshot
-![Day 1 chart](screenshot-day1.png)
+![Day 1 chart]<img width="963" height="570" alt="screenshot-day1" src="https://github.com/user-attachments/assets/1a1aa814-cf89-4b86-9789-d7674e0e0bbd" />
+
 
 ## Next Steps
 - Clean the data in Power Query.
